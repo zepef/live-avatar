@@ -80,7 +80,7 @@ export default function Home() {
 
   return (
     <main className="flex-1 flex flex-col items-center justify-center gap-6 p-6">
-      <h1 className="text-2xl font-semibold">live-avatar</h1>
+      <h1 className="text-2xl font-semibold">Mon assistant comptable</h1>
 
       <div className="w-full max-w-2xl aspect-video bg-black/90 rounded-lg overflow-hidden">
         <video

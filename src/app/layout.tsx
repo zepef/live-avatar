@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "live-avatar",
-  description: "Avatar Q&A streamé via HeyGen LiveAvatar",
+  title: "mon assistant comptable",
+  description: "Mon assistant comptable — avatar Q&A streamé via HeyGen LiveAvatar",
 };
 
 export default function RootLayout({
