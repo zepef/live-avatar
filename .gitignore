@@ -1,0 +1,20 @@
+# node / pnpm
+node_modules/
+.pnpm-store/
+
+# next
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# env (no secrets in git)
+.env
+.env.local
+.env*.local
+!.env.local.example
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
